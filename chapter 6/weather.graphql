@@ -1,0 +1,6 @@
+query Weather($zip: String! = "96826") {
+  weather(zip: $zip) {
+    zip
+    weather
+  }
+}
